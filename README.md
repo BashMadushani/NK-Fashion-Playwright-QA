@@ -1,6 +1,3 @@
-# NK-Fashion-Playwright-QA
-E-commerce QA Automation Project using Playwright and JavaScript
-
 # NK Fashion Store – Playwright QA Automation
 
 ## Project Overview
